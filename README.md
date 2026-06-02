@@ -12,4 +12,4 @@
 ```bash
 git clone https://github.com/username_anda/video_to_ascii.git
 cd video_to_ascii
-pip install -r requirements.txt
+pip install -r requirements.txt"# video_to_ascii" 
